@@ -1,4 +1,4 @@
-# Local generated files only / 仅排除本地生成文件
+# Local generated files only
 .DS_Store
 __pycache__/
 *.py[cod]
